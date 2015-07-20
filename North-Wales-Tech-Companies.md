@@ -10,3 +10,5 @@
 * Futurium
 * OpenEnergyMonitor
 * Semantise
+* http://www.gaia-tech.com/
+* http://www.zipworld.co.uk/
