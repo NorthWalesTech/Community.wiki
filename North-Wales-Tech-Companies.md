@@ -8,6 +8,7 @@
 * OpenEnergyMonitor
 * Semantise
 
+
 ## Parc Menai
 
 * http://www.fundtech.com/ (used to be Accountis)
@@ -16,6 +17,8 @@
 * Book People
 * http://www.gaia-tech.com/
 * http://www.inspiredgaminggroup.com/
+* Megni Energy Monitoring 
+
 
 ## Bangor
 
