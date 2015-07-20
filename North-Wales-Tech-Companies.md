@@ -18,9 +18,9 @@
 ## Parc Menai
 
 * http://www.parcmenai.com/
-** http://www.parcmenai.com/en-GB/ty_menai-63.aspx
-** http://www.parcmenai.com/en-GB/intec-59.aspx
-** http://www.parcmenai.com/en-GB/a_-_z_directory-37.aspx
+  * [Ty Menai](http://www.parcmenai.com/en-GB/ty_menai-63.aspx)
+  * [Intec](http://www.parcmenai.com/en-GB/intec-59.aspx)
+  * [Parc Menai A-Z](http://www.parcmenai.com/en-GB/a_-_z_directory-37.aspx)
 
 * http://www.fundtech.com/ (used to be Accountis)
 * http://www.securetrading.com/ (Still in Parc Menai)
