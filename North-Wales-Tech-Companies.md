@@ -7,6 +7,8 @@
 * Futurium
 * OpenEnergyMonitor
 * Semantise
+* Qioptic
+* TRB
 
 ## Recruitment
 
@@ -46,5 +48,4 @@
 ## Caernarfon
 
 ## Ynys Mon
-
 
