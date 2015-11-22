@@ -7,8 +7,6 @@
 
 [List of Societies](http://www.bangorstudents.com/societies/list.php.en)
 
-* [Bangor University Technical Team](https://www.facebook.com/bangorunitechteam)
-* [Bangor University Open Source Society (BOSS)](https://www.facebook.com/groups/120740677997706/)
 * [Bangor University Makerspace (BUM)](https://www.facebook.com/groups/357117454494505/)
 * [Bangor Lego Team](http://www.bangorstudents.com/societies/list.php.en)
 * [Student Cut Films](https://www.facebook.com/groups/357768887578771/)
