@@ -1,4 +1,4 @@
-2015-12-09T18:30 @ North Wales Welsh for Adults Centre
+2015-12-09T18:30 @ North Wales Welsh for Adults Centre (Attendance ~20)
 
 ## Tech Talks
 
