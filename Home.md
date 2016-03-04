@@ -9,4 +9,4 @@ North Wales Tech is a Technology and Developer Community for North Wales
 
 ### 2015
 
-* [Event 1 : Tech Talks and Mince Pies]() (December 2015)
+* [Event 1 : Tech Talks and Mince Pies](wiki/Event-1:-Tech-Talks-and-Mince-Pies) (December 2015)
