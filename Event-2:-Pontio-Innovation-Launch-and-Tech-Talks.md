@@ -1,4 +1,4 @@
-2016-01-28T20:00 @ Pontio (Attendance 40+)
+2016-01-28T20:00 @ Pontio (Attendance ~40)
 
 ## Full STEAM Ahead Lecture
 
