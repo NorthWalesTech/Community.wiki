@@ -10,4 +10,4 @@ This is a more developer focused event based in Ty Menai catering to requests fo
 
 ### How We Use Docker (David Hunnisett)
 
-### From Containers to Self-Contained (@carwyn)
+### From Containers to Self-Contained (Carwyn Edwards)
