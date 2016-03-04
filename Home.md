@@ -1,1 +1,12 @@
-Welcome to the NorthWalesTech wiki!
+North Wales Tech is a Technology and Developer Community for North Wales
+
+## Event History
+
+### 2016
+
+* Event 3: St Patrick's Day Dev Talks (March 2016)
+* Event 2: Pontio Innovation Launch and Tech Talks (January 2016)
+
+### 2015
+
+* Event 1 : Tech Talks and Mince Pies (December 2015)
