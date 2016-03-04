@@ -6,7 +6,7 @@
 
 ### Giving Grails the Boot - Spring-Boot and Java Power-Tips (Rob Shepherd)
 
-### An Adventure in Art and Tech (Carwyh Edwards)
+### An Adventure in Art and Tech (Carwyn Edwards)
 
 A collaboration with a local artist Ronan Devlin to create a digital artwork raising awareness of data privacy issues.
 
