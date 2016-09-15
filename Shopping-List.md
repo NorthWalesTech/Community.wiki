@@ -5,6 +5,7 @@
 # Things
 * IOT board (custom version of pixel ?)
 * Access points + 4g
+* soldering kit
 
 # Marketing
 * Stand with Logo
