@@ -16,3 +16,9 @@
 # Locations / Food
 * Film Night
 * Coffee
+* Entry for away trips (e.g. Bletchley)
+
+# Transport
+* bus / train
+* day trips 
+* speakers + accommodation / exspenses 
