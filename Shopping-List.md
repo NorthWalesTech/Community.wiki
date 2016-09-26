@@ -1,3 +1,22 @@
+
+To kick start a phase change:
+
+* Raise global temperature.
+* Drop global pressure.
+
+* Reduce resistance to activities happening.
+* Increase activity density.
+* Increase minimum knowledge level and confidence.
+* Higher kinetic energy of individuals leading more successful collaborative reactions.
+
+* Raise acceptance of failure. Just try again. Failure is a requirement.
+
+* Basic income and part time working links. Must be safe to fail.
+
+* Do more stupid projects.
+
+Result: higher probability of 
+
 # Wearables
 * T shirts
 * Hoodie
